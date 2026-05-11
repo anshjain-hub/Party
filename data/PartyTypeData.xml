@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<entity-facade-xml type="seed">
+
+    <!-- Party Type Enums -->
+    <moqui.basic.Enumeration enumId="PERSON" enumTypeId="PartyType" description="Person"/>
+    <moqui.basic.Enumeration enumId="PARTY_GROUP" enumTypeId="PartyType" description="Party Group"/>
+
+    <!-- ContactMech Type Enums -->
+    <moqui.basic.Enumeration enumId="EMAIL" enumTypeId="ContactMechType" description="Email"/>
+    <moqui.basic.Enumeration enumId="TELECOM_NUMBER" enumTypeId="ContactMechType" description="Phone"/>
+    <moqui.basic.Enumeration enumId="POSTAL_ADDRESS" enumTypeId="ContactMechType" description="Postal Address"/>
+
+    <!-- Sample Party - Person -->
+    <mantle.party.Party partyId="PARTY_001" partyTypeEnumId="PERSON" createdDate="2025-01-01 00:00:00"/>
+    <mantle.party.Person partyId="PARTY_001" firstName="John" lastName="Doe" dateOfBirth="1990-01-01"/>
+
+    <!-- Sample Party - Group -->
+    <mantle.party.Party partyId="PARTY_002" partyTypeEnumId="PARTY_GROUP" createdDate="2025-01-01 00:00:00"/>
+    <mantle.party.PartyGroup partyId="PARTY_002" groupName="HotWax Systems" description="Technology Company"/>
+
+    <!-- ContactMech Records -->
+    <mantle.party.ContactMech contactMechId="CM_001" contactMechTypeId="EMAIL" infoString="john.doe@example.com"/>
+    <mantle.party.ContactMech contactMechId="CM_002" contactMechTypeId="TELECOM_NUMBER" infoString="555-1234"/>
+
+    <!-- PartyContactMech Links -->
+    <mantle.party.PartyContactMech partyId="PARTY_001" contactMechId="CM_001" fromDate="2025-01-01 00:00:00"/>
+    <mantle.party.PartyContactMech partyId="PARTY_001" contactMechId="CM_002" fromDate="2025-01-01 00:00:00"/>
+
+</entity-facade-xml>
