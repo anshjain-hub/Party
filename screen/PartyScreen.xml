@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<screen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="http://moqui.org/xsd/xml-screen-3.xsd"
+        title="Party List">
+
+    <actions>
+        <entity-find entity-name="mantle.party.Party" list="partyList"/>
+    </actions>
+
+    <widgets>
+        <form-list name="PartyList" list="partyList" skip-form="true">
+            <field name="partyId"><default-field title="Party ID"><display/></default-field></field>
+            <field name="partyTypeEnumId"><default-field title="Type"><display/></default-field></field>
+            <field name="createdDate"><default-field title="Created Date"><display/></default-field></field>
+        </form-list>
+    </widgets>
+
+</screen>

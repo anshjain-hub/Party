@@ -1,0 +1,8 @@
+ggX<?xml version="1.0" encoding="UTF-8"?>
+<component name="party" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <webapp-list>
+        <webapp name="webroot">
+            <screen location="component://party/screen/PartyScreen.xml" path="/partyScreen"/>
+        </webapp>
+    </webapp-list>
+</component>
